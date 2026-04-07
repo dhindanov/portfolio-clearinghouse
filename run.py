@@ -17,5 +17,7 @@ if __name__ == '__main__':
         from portfolio.app import app
         with app.app_context():
             from portfolio.dao import db
+import utils.transport
+import utils.session
             db.create_all()
         app.run(host='0.0.0.0', port=5000, debug=True)

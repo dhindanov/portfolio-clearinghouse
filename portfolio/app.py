@@ -8,6 +8,8 @@ from .dao import db
 from .handler import ISODateEncoder
 
 
+import utils.transport
+import utils.session
 app = OpenAPI(__name__, info=Info(title='Portfolio API', version='1.0.0'))
 app.json = ISODateEncoder(app)  # output dates in isoformat
 app.url_map.strict_slashes = False
